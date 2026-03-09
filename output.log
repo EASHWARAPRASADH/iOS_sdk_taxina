@@ -1,0 +1,116 @@
+Building for debugging...
+[0/4] Write sources
+[1/4] Write swift-version--58304C5D6DBC2206.txt
+[3/6] Emitting module TaxinaChatDemo
+[4/6] Compiling TaxinaChatDemo TaxinaChatDemoApp.swift
+[4/7] Write Objects.LinkFileList
+[5/7] Linking TaxinaChatDemo
+[6/7] Applying TaxinaChatDemo
+Build of product 'TaxinaChatDemo' complete! (0.80s)
+2026-02-13 09:55:13.727 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Adding handler for event: connect
+2026-02-13 09:55:13.727 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Adding handler for event: disconnect
+2026-02-13 09:55:13.728 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Adding handler for event: error
+2026-02-13 09:55:13.728 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Adding handler for event: new_message
+2026-02-13 09:55:13.728 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Adding handler for event: message_error
+2026-02-13 09:55:13.728 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Handling event: statusChange with data: [connecting, 2]
+2026-02-13 09:55:13.728 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Joining namespace /
+2026-02-13 09:55:13.728 TaxinaChatDemo[11667:8852190] LOG SocketManager: Tried connecting socket when engine isn't open. Connecting
+2026-02-13 09:55:13.728 TaxinaChatDemo[11667:8852190] LOG SocketManager: Adding engine
+2026-02-13 09:55:13.728 TaxinaChatDemo[11667:8852216] LOG SocketEngine: Starting engine. Server: http://localhost:5001
+2026-02-13 09:55:13.728 TaxinaChatDemo[11667:8852216] LOG SocketEngine: Handshaking
+2026-02-13 09:55:13.732 TaxinaChatDemo[11667:8852216] LOG SocketEnginePolling: Doing polling GET http://localhost:5001/socket.io/?transport=polling&b64=1&token=demo_auth_token&EIO=4
+2026-02-13 09:55:13.742 TaxinaChatDemo[11667:8852218] LOG SocketEnginePolling: Got polling response
+2026-02-13 09:55:13.742 TaxinaChatDemo[11667:8852218] LOG SocketEnginePolling: Got poll message: 0{"sid":"N4z9lS98GNvp3SgcAAAC","upgrades":["websocket"],"pingInterval":25000,"pingTimeout":60000,"maxPayload":1000000}
+2026-02-13 09:55:13.742 TaxinaChatDemo[11667:8852218] LOG SocketEngine: Got message: 0{"sid":"N4z9lS98GNvp3SgcAAAC","upgrades":["websocket"],"pingInterval":25000,"pingTimeout":60000,"maxPayload":1000000}
+2026-02-13 09:55:13.742 TaxinaChatDemo[11667:8852218] LOG SocketEnginePolling: Doing polling GET http://localhost:5001/socket.io/?transport=polling&b64=1&token=demo_auth_token&EIO=4&sid=N4z9lS98GNvp3SgcAAAC
+2026-02-13 09:55:13.746 TaxinaChatDemo[11667:8852217] LOG SocketEngineWebSocket: Sending ws: probe as type: 2
+2026-02-13 09:55:13.746 TaxinaChatDemo[11667:8852216] LOG SocketEngine: Got message: 3probe
+2026-02-13 09:55:13.746 TaxinaChatDemo[11667:8852216] LOG SocketEngine: Received probe response, should upgrade to WebSockets
+2026-02-13 09:55:13.746 TaxinaChatDemo[11667:8852216] LOG SocketEngine: Upgrading transport to WebSockets
+2026-02-13 09:55:13.746 TaxinaChatDemo[11667:8852216] LOG SocketEnginePolling: Sending poll:  as type: 6
+2026-02-13 09:55:13.746 TaxinaChatDemo[11667:8852216] LOG SocketEnginePolling: Created POST string: 6
+2026-02-13 09:55:13.747 TaxinaChatDemo[11667:8852216] LOG SocketEnginePolling: POSTing
+2026-02-13 09:55:13.848 TaxinaChatDemo[11667:8852217] LOG SocketEnginePolling: Got polling response
+2026-02-13 09:55:13.848 TaxinaChatDemo[11667:8852217] LOG SocketEnginePolling: Got poll message: 6
+2026-02-13 09:55:13.848 TaxinaChatDemo[11667:8852217] LOG SocketEngine: Got message: 6
+2026-02-13 09:55:13.848 TaxinaChatDemo[11667:8852217] LOG SocketEngine: Switching to WebSockets
+2026-02-13 09:55:13.848 TaxinaChatDemo[11667:8852217] LOG SocketEngineWebSocket: Sending ws:  as type: 5
+2026-02-13 09:55:13.848 TaxinaChatDemo[11667:8852217] LOG SocketEngine: Flushing probe wait
+2026-02-13 09:55:13.906 TaxinaChatDemo[11667:8852190] LOG SocketManager: Engine opened Connect
+2026-02-13 09:55:13.906 TaxinaChatDemo[11667:8852216] LOG SocketEngine: Writing ws: 0/, has data: false
+2026-02-13 09:55:13.906 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Handling event: websocketUpgrade with data: [["Upgrade": "websocket", "Access-Control-Allow-Credentials": "true", "Vary": "Origin", "Connection": "Upgrade", "Sec-WebSocket-Accept": "08CrookAYQIdAdcfQB9EBfLCZKY="]]
+2026-02-13 09:55:13.906 TaxinaChatDemo[11667:8852216] LOG SocketEngineWebSocket: Sending ws: 0/, as type: 4
+2026-02-13 09:55:13.906 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Handling event: pong with data: []
+2026-02-13 09:55:13.907 TaxinaChatDemo[11667:8852218] LOG SocketEngine: Got message: 40{"sid":"tSq7vtYTQc2sKfLUAAAD"}
+2026-02-13 09:55:13.907 TaxinaChatDemo[11667:8852190] LOG SocketParser: Parsing 0{"sid":"tSq7vtYTQc2sKfLUAAAD"}
+2026-02-13 09:55:13.907 TaxinaChatDemo[11667:8852190] LOG SocketParser: Decoded packet as: SocketPacket {type: 0; data: [{
+    sid = tSq7vtYTQc2sKfLUAAAD;
+}]; id: -1; placeholders: -1; nsp: /}
+2026-02-13 09:55:13.907 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Socket connected
+2026-02-13 09:55:13.907 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Handling event: statusChange with data: [connected, 3]
+2026-02-13 09:55:13.907 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Handling event: connect with data: ["/", ["sid": tSq7vtYTQc2sKfLUAAAD]]
+2026-02-13 09:55:13.907 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Emitting: 2["join_chat",{"chatSessionId":"507f1f77bcf86cd799439011"}], Ack: false
+2026-02-13 09:55:13.907 TaxinaChatDemo[11667:8852218] LOG SocketEngine: Writing ws: 2["join_chat",{"chatSessionId":"507f1f77bcf86cd799439011"}] has data: false
+2026-02-13 09:55:13.907 TaxinaChatDemo[11667:8852218] LOG SocketEngineWebSocket: Sending ws: 2["join_chat",{"chatSessionId":"507f1f77bcf86cd799439011"}] as type: 4
+2026-02-13 09:55:13.910 TaxinaChatDemo[11667:8852222] LOG SocketEngine: Got message: 42["error",{"message":"Chat session not found"}]
+2026-02-13 09:55:13.910 TaxinaChatDemo[11667:8852190] LOG SocketParser: Parsing 2["error",{"message":"Chat session not found"}]
+2026-02-13 09:55:13.910 TaxinaChatDemo[11667:8852190] LOG SocketParser: Decoded packet as: SocketPacket {type: 2; data: [error, {
+    message = "Chat session not found";
+}]; id: -1; placeholders: -1; nsp: /}
+2026-02-13 09:55:13.910 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Handling event: error with data: [{
+    message = "Chat session not found";
+}]
+2026-02-13 09:55:38.741 TaxinaChatDemo[11667:8852700] LOG SocketEngine: Got message: 2
+2026-02-13 09:55:38.741 TaxinaChatDemo[11667:8852700] LOG SocketEngine: Writing ws:  has data: false
+2026-02-13 09:55:38.741 TaxinaChatDemo[11667:8852700] LOG SocketEngineWebSocket: Sending ws:  as type: 3
+2026-02-13 09:55:38.741 TaxinaChatDemo[11667:8852190] LOG SocketIOClient{/}: Handling event: ping with data: []
+494] LOG SocketIOClient{/}: Handling event: ping with data: []
+2026-02-13 09:55:19.791 TaxinaChatDemo[11304:8850513] LOG SocketEngineWebSocket: Sending ws:  as type: 3
+2026-02-13 09:55:31.954 TaxinaChatDemo[11304:8850494] LOG SocketIOClient{/}: Emitting: 2["send_message",{"chatSessionId":"ride_simulation_1","text":"Where are you?","type":"TEXT"}], Ack: false
+2026-02-13 09:55:31.954 TaxinaChatDemo[11304:8852947] LOG SocketEngine: Writing ws: 2["send_message",{"chatSessionId":"ride_simulation_1","text":"Where are you?","type":"TEXT"}] has data: false
+2026-02-13 09:55:31.954 TaxinaChatDemo[11304:8852947] LOG SocketEngineWebSocket: Sending ws: 2["send_message",{"chatSessionId":"ride_simulation_1","text":"Where are you?","type":"TEXT"}] as type: 4
+2026-02-13 09:55:31.958 TaxinaChatDemo[11304:8852947] LOG SocketEngine: Got message: 42["message_error",{"message":"Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\""}]
+2026-02-13 09:55:31.969 TaxinaChatDemo[11304:8850494] LOG SocketParser: Parsing 2["message_error",{"message":"Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\""}]
+2026-02-13 09:55:31.969 TaxinaChatDemo[11304:8850494] LOG SocketParser: Decoded packet as: SocketPacket {type: 2; data: [message_error, {
+    message = "Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\"";
+}]; id: -1; placeholders: -1; nsp: /}
+2026-02-13 09:55:31.969 TaxinaChatDemo[11304:8850494] LOG SocketIOClient{/}: Handling event: message_error with data: [{
+    message = "Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\"";
+}]
+2026-02-13 09:55:32.434 TaxinaChatDemo[11304:8850494] LOG SocketIOClient{/}: Emitting: 2["send_message",{"chatSessionId":"ride_simulation_1","text":"5 mins away","type":"TEXT"}], Ack: false
+2026-02-13 09:55:32.434 TaxinaChatDemo[11304:8852947] LOG SocketEngine: Writing ws: 2["send_message",{"chatSessionId":"ride_simulation_1","text":"5 mins away","type":"TEXT"}] has data: false
+2026-02-13 09:55:32.434 TaxinaChatDemo[11304:8852947] LOG SocketEngineWebSocket: Sending ws: 2["send_message",{"chatSessionId":"ride_simulation_1","text":"5 mins away","type":"TEXT"}] as type: 4
+2026-02-13 09:55:32.436 TaxinaChatDemo[11304:8852771] LOG SocketEngine: Got message: 42["message_error",{"message":"Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\""}]
+2026-02-13 09:55:32.438 TaxinaChatDemo[11304:8850494] LOG SocketParser: Parsing 2["message_error",{"message":"Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\""}]
+2026-02-13 09:55:32.438 TaxinaChatDemo[11304:8850494] LOG SocketParser: Decoded packet as: SocketPacket {type: 2; data: [message_error, {
+    message = "Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\"";
+}]; id: -1; placeholders: -1; nsp: /}
+2026-02-13 09:55:32.438 TaxinaChatDemo[11304:8850494] LOG SocketIOClient{/}: Handling event: message_error with data: [{
+    message = "Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\"";
+}]
+2026-02-13 09:55:44.793 TaxinaChatDemo[11304:8852958] LOG SocketEngine: Got message: 2
+2026-02-13 09:55:44.793 TaxinaChatDemo[11304:8852958] LOG SocketEngine: Writing ws:  has data: false
+2026-02-13 09:55:44.793 TaxinaChatDemo[11304:8852958] LOG SocketEngineWebSocket: Sending ws:  as type: 3
+2026-02-13 09:55:44.793 TaxinaChatDemo[11304:8850494] LOG SocketIOClient{/}: Handling event: ping with data: []
+2026-02-13 09:55:45.537 TaxinaChatDemo[11304:8850494] LOG SocketIOClient{/}: Emitting: 2["send_message",{"text":"I'm here","chatSessionId":"ride_simulation_1","type":"TEXT"}], Ack: false
+2026-02-13 09:55:45.537 TaxinaChatDemo[11304:8852958] LOG SocketEngine: Writing ws: 2["send_message",{"text":"I'm here","chatSessionId":"ride_simulation_1","type":"TEXT"}] has data: false
+2026-02-13 09:55:45.537 TaxinaChatDemo[11304:8852958] LOG SocketEngineWebSocket: Sending ws: 2["send_message",{"text":"I'm here","chatSessionId":"ride_simulation_1","type":"TEXT"}] as type: 4
+2026-02-13 09:55:45.538 TaxinaChatDemo[11304:8852958] LOG SocketEngine: Got message: 42["message_error",{"message":"Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\""}]
+2026-02-13 09:55:45.539 TaxinaChatDemo[11304:8850494] LOG SocketParser: Parsing 2["message_error",{"message":"Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\""}]
+2026-02-13 09:55:45.539 TaxinaChatDemo[11304:8850494] LOG SocketParser: Decoded packet as: SocketPacket {type: 2; data: [message_error, {
+    message = "Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\"";
+}]; id: -1; placeholders: -1; nsp: /}
+2026-02-13 09:55:45.539 TaxinaChatDemo[11304:8850494] LOG SocketIOClient{/}: Handling event: message_error with data: [{
+    message = "Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\"";
+}]
+2026-02-13 09:55:45.979 TaxinaChatDemo[11304:8850494] LOG SocketIOClient{/}: Emitting: 2["send_message",{"chatSessionId":"ride_simulation_1","type":"TEXT","text":"Where are you?"}], Ack: false
+2026-02-13 09:55:45.979 TaxinaChatDemo[11304:8852771] LOG SocketEngine: Writing ws: 2["send_message",{"chatSessionId":"ride_simulation_1","type":"TEXT","text":"Where are you?"}] has data: false
+2026-02-13 09:55:45.979 TaxinaChatDemo[11304:8852771] LOG SocketEngineWebSocket: Sending ws: 2["send_message",{"chatSessionId":"ride_simulation_1","type":"TEXT","text":"Where are you?"}] as type: 4
+2026-02-13 09:55:45.980 TaxinaChatDemo[11304:8852771] LOG SocketEngine: Got message: 42["message_error",{"message":"Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\""}]
+2026-02-13 09:55:45.981 TaxinaChatDemo[11304:8850494] LOG SocketParser: Parsing 2["message_error",{"message":"Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\""}]
+2026-02-13 09:55:45.981 TaxinaChatDemo[11304:8850494] LOG SocketParser: Decoded packet as: SocketPacket {type: 2; data: [message_error, {
+    message = "Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\"";
+}]; id: -1; placeholders: -1; nsp: /}
+2026-02-13 09:55:45.981 TaxinaChatDemo[11304:8850494] LOG SocketIOClient{/}: Handling event: message_error with data: [{
+    message = "Cast to ObjectId failed for value \"ride_simulation_1\" (type string) at path \"_id\" for model \"ChatSession\"";
+}]
